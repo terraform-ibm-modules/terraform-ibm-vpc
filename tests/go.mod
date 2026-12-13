@@ -4,7 +4,7 @@ go 1.26.10
 
 require (
 	github.com/stretchr/testify v1.12.1
-	github.com/terraform-ibm-modules/ibmcloud-terratest-wrapper v1.80.12
+	github.com/terraform-ibm-modules/ibmcloud-terratest-wrapper v1.80.13
 )
 
 require (
@@ -43,7 +43,7 @@ require (
 	github.com/go-openapi/runtime v0.33.4 // indirect
 	github.com/go-openapi/runtime/server-middleware v0.33.4 // indirect
 	github.com/go-openapi/spec v1.0.1 // indirect
-	github.com/go-openapi/strfmt v0.27.5 // indirect
+	github.com/go-openapi/strfmt v0.28.0 // indirect
 	github.com/go-openapi/swag v0.29.2 // indirect
 	github.com/go-openapi/swag/cmdutils v0.29.2 // indirect
 	github.com/go-openapi/swag/conv v0.29.2 // indirect
